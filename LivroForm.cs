@@ -12,9 +12,9 @@ using static Biblioteca.BibliotecaDBDataSet;
 
 namespace Biblioteca
 {
-    public partial class Livros : Form
+    public partial class LivroForm : Form
     {
-        public Livros()
+        public LivroForm()
         {
             InitializeComponent();
             AtualizarLista();
@@ -157,10 +157,10 @@ namespace Biblioteca
 
         private void btnUsuario_Click(object sender, EventArgs e)
         {
-            Usuario usuario = new Usuario();
+            UsuarioForm usuario = new UsuarioForm(this);
             usuario.Show();
-            //hide - Como tratar
             Hide();
         }
+
     }
 }

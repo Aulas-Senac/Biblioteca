@@ -8,12 +8,20 @@
         {
             public override string ToString()
             {
-                return LivroID.ToString() + "-" + Titulo;
+                return $"{Titulo} ({Genero}) | {Autor} | {Editora} | {ISBN} | {QuantidadeDisponivel} | {DataCadastro}";
             }
         }
-        partial class LivrosDataTable
-        {
 
+        partial class UsuariosDataTable
+        {
+        }
+
+        partial class UsuariosRow
+        {
+            public override string ToString()
+            {
+                return $"{UsuarioID} - {Nome} | {Telefone} | {Email} | {DataCadastro}";
+            }
         }
     }
 }

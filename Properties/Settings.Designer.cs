@@ -26,11 +26,22 @@ namespace Biblioteca.Properties {
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.SpecialSettingAttribute(global::System.Configuration.SpecialSetting.ConnectionString)]
-        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=OSA0\\SQLEXPRESS;Initial Catalog=BibliotecaDB;Integrated Security=True" +
-            ";Encrypt=False")]
+        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=OSA0716400W11-1\\SQLEXPRESS;Initial Catalog=BibliotecaDB;Integrated Se" +
+            "curity=True;Encrypt=False")]
         public string BibliotecaDB {
             get {
                 return ((string)(this["BibliotecaDB"]));
+            }
+        }
+        
+        [global::System.Configuration.ApplicationScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.SpecialSettingAttribute(global::System.Configuration.SpecialSetting.ConnectionString)]
+        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=OSA0716346W11-1\\SQLEXPRESS;Initial Catalog=BibliotecaDB;Integrated Se" +
+            "curity=True;Encrypt=False")]
+        public string BibliotecaDBConnectionString {
+            get {
+                return ((string)(this["BibliotecaDBConnectionString"]));
             }
         }
     }
