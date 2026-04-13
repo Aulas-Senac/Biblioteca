@@ -27,4 +27,6 @@ CREATE TABLE Livros (
     QuantidadeDisponivel INT NOT NULL CHECK (QuantidadeDisponivel >= 0),
     DataCadastro DATETIME DEFAULT GETDATE()
 )
-GO
+
+EXEC ObterDados
+EXEC ObterDadosUsuario;
